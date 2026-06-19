@@ -1,0 +1,27 @@
+{
+    "Server" : {
+        "host" : "IP",
+        "database_1" : "Database",
+        "user_1" : "User",
+        "password_1" : "Password123",
+        "port" : "0000"
+    },
+    "Tables_Server_1" : {
+        "table_1" : "Table",
+        "table_1_columns" : ["Column_1", "Column_2", "Column_3"]
+    },
+    "Paths_Excel" : {
+        "path_file_1"  : "\\\\UNC_PATH\\Path\\\\File.xlsx",
+        "sheet_name_1" : "Sheet_1",
+        "sheet_columns_1" : ["Column_A","Column_B"],
+        "header_1" : 0
+    },
+    "Dictionarios" : {
+        "turns_dict_1" : [{"inicio": "09:00", "fim": "17:00"},{"inicio": "17:00", "fim": "23:59","inicio_alt": "00:00","fim_alt": "02:00"},{"inicio": "02:00", "fim": "09:00"}],
+        "Sectors" : ["Sector_1","Sector_2","Sector_3"]
+    },
+    "Data_mod" : {
+        "New_stop_colums" : ["horai_timedelta","horaf_timedelta","Dowtime_general","Dt_Planejado"],
+        "Informations" : ["remove me", "Replaceme","Replacewithme"]
+    }
+}

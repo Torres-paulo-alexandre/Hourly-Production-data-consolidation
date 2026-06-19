@@ -1,0 +1,45 @@
+#Ignorar o .json com as váriáveis de conteúdo sensível
+Variables.json
+*.json
+!Variables_Example.json
+
+#Ignorar os arquivos de Teste
+*py
+!Consol_HoraxHora_V1.py
+#Ignorar os arquivos Excel & powerbi
+*.xlsx
+*.pbix
+
+# Ambiente virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de distribuição
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ambiente e logs
+.env
+.env.local
+*.log
+*.db
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
